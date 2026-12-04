@@ -1,0 +1,28 @@
+{
+  "slug": "ml-full-logistics-arbitrage-auditor",
+  "name": "ML-Full-Logistics-Arbitrage-Auditor",
+  "platform": "mercadolivre",
+  "niche": "Mercado Livre DevCenter App Store • Logistics & Profitability",
+  "pitch_summary": "Automates the reconciliation of Mercado Envios Full storage fees, weight-based surcharges, and hidden 'long-term storage' penalties against actual sales revenue to prevent margin erosion.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "reconcile_fulfillment_fees",
+    "detect_weight_discrepancy_penalties",
+    "calculate_net_payout_per_sku"
+  ],
+  "sample_payload": {
+    "item_id": "MLB123456789",
+    "fulfillment_type": "fulfillment",
+    "storage_days": 45,
+    "declared_weight_kg": 1.2,
+    "actual_weight_kg": 1.5,
+    "tax_regime": "simples_nacional",
+    "include_fixed_cost_tier": true
+  },
+  "scopes": [
+    "read",
+    "write",
+    "offline_access"
+  ],
+  "payment_url": "https://buy.stripe.com/00wfZjgMF4pY8OgeMz9MY3N"
+}
